@@ -1,4 +1,4 @@
-package com.shravani.assgnment4;
+package com.shravani.assgnment;
 
 // Q11: Test whether a double/float value is finite
 public class FiniteCheck {

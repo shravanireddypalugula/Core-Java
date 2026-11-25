@@ -1,4 +1,4 @@
-package com.shravani.assgnment4;
+package com.shravani.assgnment;
 
 // Q15: Next floating-point value toward positive and negative infinity
 public class NextAfterInfinity {

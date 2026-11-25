@@ -1,4 +1,4 @@
-package com.shravani.assgnment4;
+package com.shravani.assgnment;
 
 import java.util.Scanner;
 

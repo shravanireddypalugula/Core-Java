@@ -1,4 +1,4 @@
-package com.shravani.assgnment4;
+package com.shravani.assgnment;
 
 // Q12: Compare two numbers as signed and as unsigned
 // compare() returns a negative number, 0, or a positive number

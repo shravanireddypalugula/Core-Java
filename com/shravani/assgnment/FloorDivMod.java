@@ -1,4 +1,4 @@
-package com.shravani.assgnment4;
+package com.shravani.assgnment;
 
 // Q13: Floor division and floor modulus
 public class FloorDivMod {
